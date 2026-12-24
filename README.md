@@ -2,7 +2,7 @@
 
 > **Prototype with made-up data.** Every company, job, number, note and name here is made up, apart from real tool names (Workday, Greenhouse, CodeSignal, HackerRank). It is not affiliated with Handshake and doesn't connect to any Handshake account.
 
-**Live demo:** `<your Vercel URL>`, no sign-in needed.
+**Live demo:** https://handshake-what-to-expect.vercel.app, no sign-in needed.
 
 **Try it in 60 seconds:**
 1. Open **Northwind Robotics**, read the **What to expect** card, and click **Apply**. The apply popup shows a short summary right above Submit.
