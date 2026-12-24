@@ -63,7 +63,7 @@ src/pages/                    job page and Tracker
 
 ## How I used AI
 
-**Tools:** Claude, used as a coding agent in a chat with a Linux sandbox. It wrote most of the first-draft code. I picked the problem, explored Handshake myself (screenshots of my own account, with personal details cropped out), reviewed every change, and pushed back when something was wrong. Handshake's recruiter told me AI help is fine for this role.
+**Tools:** Claude, used as a coding agent in a chat with a Linux sandbox. I picked the problem, explored Handshake myself (screenshots of my own account, with personal details cropped out), reviewed every change, and pushed back when something was wrong.
 
 **Rules I gave the agent:**
 
